@@ -1,0 +1,90 @@
+{
+ "campaign": "2026-10-01-us-options-medical-weight-loss",
+ "checked": 14,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": null,
+ "generated": "2026-10-01T14:32:02",
+ "hard": [],
+ "soft": [
+  [
+   "no company line",
+   "jeremyncastle M1",
+   "«Options Medical Weight Loss» is not named: check it has a line only this company gets"
+  ],
+  [
+   "no company line",
+   "jdelcecato M1",
+   "«Options Medical Weight Loss» is not named: check it has a line only this company gets"
+  ],
+  [
+   "no company line",
+   "jessicatarnawa M1",
+   "«Options Medical Weight Loss» is not named: check it has a line only this company gets"
+  ],
+  [
+   "no calendar link",
+   "joshua-hicks-10ab2014a M2",
+   "angle referral"
+  ],
+  [
+   "no company line",
+   "joshua-hicks-10ab2014a M1",
+   "«Options Medical Weight Loss» is not named: check it has a line only this company gets"
+  ],
+  [
+   "no calendar link",
+   "nicholasfoy34 M2",
+   "angle referral"
+  ],
+  [
+   "no company line",
+   "nicholasfoy34 M1",
+   "«Options Medical Weight Loss» is not named: check it has a line only this company gets"
+  ],
+  [
+   "no company line",
+   "kennysscott M1",
+   "«Options Medical Weight Loss» is not named: check it has a line only this company gets"
+  ],
+  [
+   "no company line",
+   "drmatthewwalker M1",
+   "«Options Medical Weight Loss» is not named: check it has a line only this company gets"
+  ],
+  [
+   "no company line",
+   "roscoe-nelson-6a604016 M1",
+   "«Options Medical Weight Loss» is not named: check it has a line only this company gets"
+  ],
+  [
+   "no company line",
+   "kaytee-stevens-969136127 M1",
+   "«Options Medical Weight Loss» is not named: check it has a line only this company gets"
+  ],
+  [
+   "no company line",
+   "justin-leflore-b6022552 M1",
+   "«Options Medical Weight Loss» is not named: check it has a line only this company gets"
+  ],
+  [
+   "no company line",
+   "jami-waclawski-b060323a M1",
+   "«Options Medical Weight Loss» is not named: check it has a line only this company gets"
+  ],
+  [
+   "no company line",
+   "krystle-collins-msn-fnp-c-rnc-ob-397a53203 M1",
+   "«Options Medical Weight Loss» is not named: check it has a line only this company gets"
+  ],
+  [
+   "no company line",
+   "jacob-ruff-7333b92b6 M1",
+   "«Options Medical Weight Loss» is not named: check it has a line only this company gets"
+  ],
+  [
+   "no company line",
+   "joe-pflanz M1",
+   "«Options Medical Weight Loss» is not named: check it has a line only this company gets"
+  ]
+ ]
+}

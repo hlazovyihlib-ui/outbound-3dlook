@@ -1,0 +1,64 @@
+# dependencies & build noise (anywhere)
+**/node_modules/
+**/__pycache__/
+**/*.pyc
+# secrets & local runtime state
+**/.env
+**/.venv/
+logs/
+**/*.log
+claude_code/DEV/full_stack_sm/conductor/*.db
+claude_code/DEV/full_stack_sm/conductor/*.db-wal
+claude_code/DEV/full_stack_sm/conductor/*.db-shm
+# rendered systemd units (machine-specific)
+hermes_agent/ops/systemd/generated/
+
+# --- merged from v2 ---
+
+# secrets & live runtime state — only *.example templates belong in git.
+# `**/.env` alone is NOT enough: the file you actually fill in is `secrets.env`,
+# and it holds the bot token, the Telegram api_hash and a GitHub PAT at once.
+**/secrets.env
+**/config.yaml
+**/auth.json
+**/mem0.json
+**/creds.env
+**/*.session
+**/*.session-journal
+**/*.enc
+**/*.key
+**/*.pem
+
+# conductor state. A schema-only ho.db used to be tracked and shipped in every
+# release zip; it fills with real job prompts as soon as a conductor runs.
+**/*.db
+**/*.db-wal
+**/*.db-shm
+
+# rebuilt release kits (the checked-in zip is the reference one)
+dist/
+
+# editor/ops backups. Every script in this system writes one before touching a
+# file (`.bak-<what>-<date>`, `.bak.<what>`, plain `.bak`), so they accumulate as
+# untracked noise — and git already holds the previous version of anything tracked.
+#
+# This is also a secrets rule, not just tidiness. `**/.env` above does NOT match
+# `.env.bak-dburl-20260822`: on 2026-08-22 a backup of the conductor's .env sat
+# untracked next to it, carrying the Telegram bot token, and `git add -A` would
+# have published it. The ignored ORIGINAL having a rule is worthless if its copy
+# does not.
+**/*.bak
+**/*.bak-*
+**/*.bak.*
+
+# scratch dirs used by ad-hoc test harnesses
+**/.tmp/
+
+# runtime state written by telegram-bot/notify.py: maps a short callback token to an
+# artifact path, because Telegram caps callback_data at 64 bytes. Local, regenerated.
+marketing_vb/workspace/.callback-tokens.json
+
+# Rendered social videos (marketing_vb/scripts/social_video.py, 2026-11-02) live in the PRIVATE repo
+# (3dlook-marketing-private/social-video/<slug>/), committed and pushed there by the script. They
+# only land here when that checkout is missing; this rule keeps them out of the public history.
+marketing_vb/workspace/social/articles/*/_video/*.mp4

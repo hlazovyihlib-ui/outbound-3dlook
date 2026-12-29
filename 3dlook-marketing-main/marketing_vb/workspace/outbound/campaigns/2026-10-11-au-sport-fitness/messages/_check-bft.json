@@ -1,0 +1,9 @@
+{
+ "campaign": "2026-10-11-au-sport-fitness",
+ "checked": 23,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": "bft",
+ "generated": "2026-10-12T09:25:35",
+ "hard": [],
+ "soft": []
+}

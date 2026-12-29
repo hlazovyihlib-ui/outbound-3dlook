@@ -1,0 +1,15 @@
+{
+ "campaign": "2026-10-11-au-sport-fitness",
+ "checked": 30,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": "jetts-fitness",
+ "generated": "2026-10-12T09:26:35",
+ "hard": [],
+ "soft": [
+  [
+   "sentence opening repeated",
+   "Jetts Fitness ×3",
+   "«i would value a conversation…»: angelique-woods-16a39714, david-upton-1867aa35, sam-bhandari-0a477a42a"
+  ]
+ ]
+}

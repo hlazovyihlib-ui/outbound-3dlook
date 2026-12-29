@@ -1,0 +1,15 @@
+{
+ "campaign": "2026-10-11-au-sport-fitness",
+ "checked": 1,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": "fernwood-fitness-2",
+ "generated": "2026-10-12T09:26:13",
+ "hard": [],
+ "soft": [
+  [
+   "no company line",
+   "stacey-flentje-8b9b19361 M1",
+   "«Fernwood Fitness» is not named: check it has a line only this company gets"
+  ]
+ ]
+}
