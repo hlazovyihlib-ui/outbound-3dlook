@@ -1,5 +1,0 @@
-source: HubSpot AEO
-pulled: '2026-12-23'
-aeo_signals: unavailable
-reason: HubSpot connector lacks marketing.aeo.read; scripts/hubspot-aeo.py has no
-  credentials in this session.
